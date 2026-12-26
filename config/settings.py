@@ -138,3 +138,9 @@ CORS_ALLOWED_ORIGINS = [
     'http://localhost:5173',
     'https://shefaa-beta.vercel.app',
 ]
+
+REST_FRAMEWORK = {
+    'COERCE_DECIMAL_TO_STRING': False,
+    'DEFAULT_PAGINATION_CLASS': 'rest_framework.pagination.PageNumberPagination',
+    'PAGE_SIZE': 12,
+}
